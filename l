@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do Aluno | Nome do Aluno</title>
+    <style>
+        :root {
+            --primary-color: #1a2a3a; /* Cor institucional */
+            --accent-color: #3498db;    /* Cor personalizada do aluno */
+            --bg-light: #f8f9fa;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        /* Header da Empresa */
+        header {
+            background: #fff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .company-logo {
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        /* Perfil do Aluno (Mini Currículo) */
+        .profile-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .student-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 15px;
+            object-fit: cover;
+            border: 4px solid var(--accent-color);
+        }
+
+        .student-info h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .skills-tags {
+            margin-top: 15px;
+        }
+
+        .skill {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        /* Seção de Trabalhos */
+        .works-section {
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .works-title {
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .work-item {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+            border: 1px solid #eee;
+        }
+
+        .work-item:hover {
+            transform: scale(1.03);
+        }
+
+        .work-thumb {
+            width: 100%;
+            height: 180px;
+            background: #082e6f; /* Placeholder para imagem do trabalho */
+            object-fit: cover;
+        }
+
+        .work-desc {
+            padding: 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .profile-container { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="company-logo">GOVERNO DOS MARES</div>
+    </header>
+
+    <main>
+        <section class="profile-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0hXWiuGEAL5E1raiP2fBVnxOHtBWy8DCgtg&s" alt="Nome do Aluno" class="student-photo">
+            <div class="student-info">
+                <h1>peixeeeeeeeeeeeeee</h1>
+                <p>prefeito da fenda do biquini.</p>
+                
+                <div class="skills-tags">
+                    <span class="skill">Figma</span>
+                    <span class="skill">HTML/CSS</span>
+                    <span class="skill">Adobe XD</span>
+                    <span class="skill">UI/UX</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="works-section">
+            <h2 class="works-title"></h2>
+            
+            <div class="works-grid">
+                <div class="work-item">
+                    <img src="https://via.placeholder.com/300x200" class="work-thumb" alt="Projeto 1">
+                    <div class="work-desc">cozinheiro</div>
+                </div>
+
+                <div class="work-item">
+                    <img src="https://via.placeholder.com/300x200" class="work-thumb" alt="Projeto 2">
+                    <div class="work-desc">\fisiculturista</div>
+                </div>
+
+                <div class="work-item">
+                    <img src="https://via.placeholder.com/300x200" class="work-thumb" alt="Projeto 3">
+                    <div class="work-desc">segurou o bolsonaro</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
